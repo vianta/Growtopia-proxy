@@ -64,7 +64,7 @@ designed for performance, customization and usability.
 
 ## Community
 
-- [Official Website](https://wiaproxy.com)
+- [Official Website](https://www.wiaproxy.com)
 - [Discord Server](https://discord.gg/wiaproxy)
 
 ---
